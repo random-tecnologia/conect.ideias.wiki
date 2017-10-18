@@ -26,4 +26,7 @@ Inicialmente os módulos foram:
 * Solicitações de participação;
 * Criação, edição, atualização e exclusão de projetos;
 * Configurações de perfil e de conta (alterar dados cadastrais e do perfil);
-* Gerenciamento de permissões através de sessões (personalizar o conteúdo e ações de acordo com o tipo do usuário;
+* Gerenciamento de permissões através de sessões (personalizar o conteúdo e ações de acordo com o tipo do usuário);
+* Criação dos layouts e design do sistema.
+
+Além do Github para organizar e manter nosso código, usamos o Trello para gerenciar as tarefas e o Gantter for Google Drive para criar o cronograma.
